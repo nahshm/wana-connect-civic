@@ -3313,6 +3313,58 @@ export type Database = {
           },
         ]
       }
+      feed_promotions: {
+        Row: {
+          body: string
+          created_at: string
+          created_by: string
+          cta_label: string
+          destination_url: string
+          ends_at: string | null
+          id: string
+          media: NonNullable<Json>
+          organization_name: string
+          promotion_type: Database["public"]["Enums"]["feed_promotion_type"]
+          starts_at: string
+          status: Database["public"]["Enums"]["feed_promotion_status"]
+          title: string
+          updated_at: string
+        }
+        ComputedFields: never
+        Insert: {
+          body?: string
+          created_at?: string
+          created_by?: string
+          cta_label?: string
+          destination_url: string
+          ends_at?: string | null
+          id?: string
+          media?: NonNullable<Json>
+          organization_name: string
+          promotion_type: Database["public"]["Enums"]["feed_promotion_type"]
+          starts_at?: string
+          status?: Database["public"]["Enums"]["feed_promotion_status"]
+          title: string
+          updated_at?: string
+        }
+        Update: {
+          body?: string
+          created_at?: string
+          created_by?: string
+          cta_label?: string
+          destination_url?: string
+          ends_at?: string | null
+          id?: string
+          media?: NonNullable<Json>
+          organization_name?: string
+          promotion_type?: Database["public"]["Enums"]["feed_promotion_type"]
+          starts_at?: string
+          status?: Database["public"]["Enums"]["feed_promotion_status"]
+          title?: string
+          updated_at?: string
+        }
+        Relationships: []
+      }
       goat_levels: {
         Row: {
           badge_color: string | null
@@ -8189,6 +8241,8 @@ export type Database = {
         | "citizen"
         | "super_admin"
       content_type: "text" | "video" | "image" | "poll" | "live"
+      feed_promotion_status: "draft" | "active" | "paused" | "completed"
+      feed_promotion_type: "paid_sponsorship" | "official_promotion"
       official_level:
         | "executive"
         | "governor"
@@ -8360,6 +8414,8 @@ export const Constants = {
         "super_admin",
       ],
       content_type: ["text", "video", "image", "poll", "live"],
+      feed_promotion_status: ["draft", "active", "paused", "completed"],
+      feed_promotion_type: ["paid_sponsorship", "official_promotion"],
       official_level: [
         "executive",
         "governor",

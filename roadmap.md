@@ -13,3 +13,10 @@
 - [x] Phase 7: retired tables dropped (approved)
 - [x] Review: finish Phase 7 leftovers (education, skills, forums, crisis/anonymous reports) — move code off them, then drop
 - [x] Review: switch off education quests; check feed clip black box
+
+# Unified feed cards and posting
+- [ ] Define shared feed item types for posts, clips, paid sponsorships, and official promotions
+- [ ] Add accessible multi-photo carousel and aspect-ratio-safe video media display
+- [ ] Unify post and clip creation/editing around one type-aware composer
+- [ ] Add admin-managed promotion data, feed rendering, and access rules
+- [ ] Add focused tests and verify feed/composer behavior at desktop and mobile sizes
